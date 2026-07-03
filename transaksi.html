@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaksi - Lumera</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        <img src="12.jpg" alt="Logo">
+        <h2>Lumera</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="produk.html">Produk</a></li>
+            <li><a href="transaksi.html" class="active">Transaksi</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<section class="transaksi">
+
+    <div class="form-box">
+
+        <h2>Form Transaksi</h2>
+
+        <form id="formTransaksi">
+
+            <div class="input-group">
+                <label>Nama Pembeli</label>
+                <input type="text" id="nama" placeholder="Masukkan nama pembeli">
+            </div>
+
+            <div class="input-group">
+                <label>Pilih Produk</label>
+
+                <select id="produk">
+
+                    <option value="">-- Pilih Produk --</option>
+
+                    <option value="85000">Facial Wash</option>
+
+                    <option value="95000">Toner</option>
+
+                    <option value="150000">Serum</option>
+
+                    <option value="120000">Moisturizer</option>
+
+                    <option value="110000">Sunscreen</option>
+
+                    <option value="35000">Face Mask</option>
+
+                </select>
+
+            </div>
+
+            <div class="input-group">
+                <label>Jumlah</label>
+                <input type="number" id="jumlah" min="1">
+            </div>
+
+            <div class="input-group">
+                <label>Harga</label>
+                <input type="text" id="harga" readonly>
+            </div>
+
+            <div class="input-group">
+                <label>Total</label>
+                <input type="text" id="total" readonly>
+            </div>
+
+            <button type="submit" class="btn">
+                Simpan Transaksi
+            </button>
+
+        </form>
+
+        <br>
+
+        <a href="daftar-transaksi.html" class="lihat">
+            Lihat Daftar Transaksi →
+        </a>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
